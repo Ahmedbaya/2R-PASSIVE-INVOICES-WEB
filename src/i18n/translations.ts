@@ -302,7 +302,35 @@ const en = {
   totalsByCurrency: 'Totals by currency',
   exportDone: 'File downloaded.',
   printHint: 'A print window opened. Choose "Save as PDF" as the destination to get a PDF file.',
-  noAttachment: 'No attachment.'
+  noAttachment: 'No attachment.',
+    activity: 'What they sell',
+  activityPlaceholder:
+    'Products or services this supplier provides, for example zippers, buttons, lining fabric…',
+  supplierProfile: 'Supplier profile',
+  tabProfile: 'Profile',
+  tabItems: 'Items purchased',
+  tabInvoices: 'Invoices',
+  noActivity: 'Not filled in yet.',
+  contactDetails: 'Contact details',
+  profTotals: 'Totals by currency',
+  addItem: '+ Add item',
+  newItem: 'New item',
+  editItem: 'Edit item',
+  deleteItem: 'Delete',
+  deleteItemConfirm: 'Delete this item?',
+  itemName: 'Item name',
+  itemReference: 'Supplier reference / code',
+  itemUnit: 'Unit',
+  itemUnitPlaceholder: 'pcs, m, kg, box…',
+  itemUnitPrice: 'Unit price',
+  searchItems: 'Search items…',
+  noItems: 'No items recorded for this supplier yet.',
+  colItem: 'Item',
+  colUnit: 'Unit',
+  colUnitPrice: 'Unit price',
+  colItems: 'Items',
+  errItemExists: 'This supplier already has an item with this name.',
+  searchSuppliersAndItems: 'Search (code, name, what they sell, contact, item)…'
 }
 
 export type Dictionary = Record<keyof typeof en, string>
@@ -604,7 +632,35 @@ const fr: Dictionary = {
   exportDone: 'Fichier téléchargé.',
   printHint:
     "Une fenêtre d'impression s'est ouverte. Choisissez « Enregistrer au format PDF » comme destination pour obtenir un fichier PDF.",
-  noAttachment: 'Aucune pièce jointe.'
+  noAttachment: 'Aucune pièce jointe.',
+    activity: "Ce qu'ils vendent",
+  activityPlaceholder:
+    'Produits ou services fournis, par exemple fermetures éclair, boutons, tissu de doublure…',
+  supplierProfile: 'Fiche fournisseur',
+  tabProfile: 'Profil',
+  tabItems: 'Articles achetés',
+  tabInvoices: 'Factures',
+  noActivity: 'Pas encore renseigné.',
+  contactDetails: 'Coordonnées',
+  profTotals: 'Totaux par devise',
+  addItem: '+ Ajouter un article',
+  newItem: 'Nouvel article',
+  editItem: "Modifier l'article",
+  deleteItem: 'Supprimer',
+  deleteItemConfirm: 'Supprimer cet article ?',
+  itemName: "Nom de l'article",
+  itemReference: 'Référence / code fournisseur',
+  itemUnit: 'Unité',
+  itemUnitPlaceholder: 'pièce, m, kg, carton…',
+  itemUnitPrice: 'Prix unitaire',
+  searchItems: 'Rechercher un article…',
+  noItems: 'Aucun article enregistré pour ce fournisseur pour le moment.',
+  colItem: 'Article',
+  colUnit: 'Unité',
+  colUnitPrice: 'Prix unitaire',
+  colItems: 'Articles',
+  errItemExists: 'Ce fournisseur a déjà un article portant ce nom.',
+  searchSuppliersAndItems: 'Rechercher (code, nom, activité, contact, article)…'
 }
 
 const it: Dictionary = {
@@ -901,7 +957,35 @@ const it: Dictionary = {
   exportDone: 'File scaricato.',
   printHint:
     'Si è aperta una finestra di stampa. Scegli « Salva come PDF » come destinazione per ottenere un file PDF.',
-  noAttachment: 'Nessun allegato.'
+  noAttachment: 'Nessun allegato.',
+    activity: 'Cosa vendono',
+  activityPlaceholder:
+    'Prodotti o servizi forniti, ad esempio cerniere, bottoni, tessuto per fodere…',
+  supplierProfile: 'Scheda fornitore',
+  tabProfile: 'Profilo',
+  tabItems: 'Articoli acquistati',
+  tabInvoices: 'Fatture',
+  noActivity: 'Non ancora compilato.',
+  contactDetails: 'Recapiti',
+  profTotals: 'Totali per valuta',
+  addItem: '+ Aggiungi articolo',
+  newItem: 'Nuovo articolo',
+  editItem: 'Modifica articolo',
+  deleteItem: 'Elimina',
+  deleteItemConfirm: 'Eliminare questo articolo?',
+  itemName: "Nome dell'articolo",
+  itemReference: 'Riferimento / codice fornitore',
+  itemUnit: 'Unità',
+  itemUnitPlaceholder: 'pz, m, kg, scatola…',
+  itemUnitPrice: 'Prezzo unitario',
+  searchItems: 'Cerca articoli…',
+  noItems: 'Nessun articolo registrato per questo fornitore.',
+  colItem: 'Articolo',
+  colUnit: 'Unità',
+  colUnitPrice: 'Prezzo unitario',
+  colItems: 'Articoli',
+  errItemExists: 'Questo fornitore ha già un articolo con questo nome.',
+  searchSuppliersAndItems: 'Cerca (codice, nome, attività, contatto, articolo)…'
 }
 
 export const translations: Record<Lang, Dictionary> = { en, fr, it }
